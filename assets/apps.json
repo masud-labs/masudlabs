@@ -431,5 +431,143 @@
       "localDataHandling": "Go to Android Settings > Apps > Candy Puzzle > Storage > Clear Storage, or uninstall the game to remove all local progress.",
       "supportNotes": "For support or deletion requests, email masudlabssupport@gmail.com."
     }
+  },
+  {
+    "id": "mmusic-player",
+    "slug": "mmusic-player",
+    "name": "MMusic Player",
+    "shortDescription": "An Android music player for listening to audio stored on your device, with optional online lyrics and album-art lookup.",
+    "longDescription": "MMusic Player is an Android music player developed by Masud Labs. It plays audio files available on your device and supports local playlists, playback preferences, equalizer and audio-effect features. Optional online features can search for lyrics through LRCLIB and album artwork through Apple's iTunes Search API. MMusic Player is currently available to invited testers through Google Play Closed Testing.",
+    "category": "Music & Audio",
+    "platform": "Android",
+    "status": "Closed Testing",
+    "iconKey": "music",
+    "accent": "cyan",
+    "featured": false,
+    "packageName": "com.masud.mmusic",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.masud.mmusic",
+    "screenshots": [],
+    "features": [
+      {
+        "title": "On-Device Music Playback",
+        "description": "Find and play audio files made available to the app on your Android device.",
+        "state": "implemented"
+      },
+      {
+        "title": "Playlists and Playback Preferences",
+        "description": "Keep playlists and playback preferences stored locally on your device.",
+        "state": "implemented"
+      },
+      {
+        "title": "Equalizer and Audio Effects",
+        "description": "Use supported audio settings and equalizer-related effects.",
+        "state": "implemented"
+      },
+      {
+        "title": "Optional Lyrics Lookup",
+        "description": "Search for matching lyrics online through LRCLIB when you choose to use the feature.",
+        "state": "implemented"
+      },
+      {
+        "title": "Optional Album-Art Search",
+        "description": "Search for matching artwork through Apple's iTunes Search API and save selected artwork locally.",
+        "state": "implemented"
+      },
+      {
+        "title": "Local Lyrics and Artwork",
+        "description": "Use supported lyrics and artwork saved on your device.",
+        "state": "implemented"
+      }
+    ],
+    "privacyPolicy": {
+      "isDraftNotice": false,
+      "lastUpdated": "December 4, 2026",
+      "introduction": "MMusic Player is an Android music player designed to play audio stored on your device. It also offers optional online features, including lyrics lookup and album-art search. This Privacy Policy explains how the app handles information.",
+      "informationCollected": [
+        "Audio files and track information made available to the app by Android on your device.",
+        "Track title, artist, album name, and track duration may be sent to LRCLIB when you request an online lyrics lookup.",
+        "Search terms may be sent to Apple's iTunes Search API when you request an online album-art search.",
+        "Locally stored app information may include playlists, playback preferences, equalizer presets, lyrics saved for offline use, and selected or downloaded album artwork."
+      ],
+      "informationProcessed": [
+        "Audio playback takes place on your device. The reviewed source project does not upload local music files to a Masud Labs server.",
+        "Optional lyrics lookup sends relevant track information to LRCLIB.",
+        "Optional album-art lookup sends the search term to Apple's iTunes Search API; selected artwork may be downloaded and stored locally."
+      ],
+      "devicePermissions": [
+        {
+          "permission": "Audio and Media Access",
+          "purpose": "To find, read, and play audio files available to the app and read available track information."
+        },
+        {
+          "permission": "Notifications and Foreground Media Playback",
+          "purpose": "To show playback information and controls and continue playback when the app is not in the foreground, where supported."
+        },
+        {
+          "permission": "Audio Settings",
+          "purpose": "To support audio effects and equalizer-related features."
+        },
+        {
+          "permission": "Bluetooth",
+          "purpose": "To support compatible Bluetooth audio devices and playback controls, where supported."
+        },
+        {
+          "permission": "Internet Access",
+          "purpose": "To provide optional online lyrics and album-art search features."
+        }
+      ],
+      "googleSignIn": {
+        "applicable": false,
+        "details": "MMusic Player does not implement Google Sign-In or a Masud Labs user account in the source project reviewed for this policy."
+      },
+      "googleDriveApi": {
+        "applicable": false,
+        "details": "MMusic Player does not implement Google Drive backup or access to Google Drive appDataFolder in the source project reviewed for this policy."
+      },
+      "dataStorageAndSecurity": "The app is designed to keep locally stored information within Android app storage. Online lyrics and album-art requests use internet connections to the third-party services described in the Privacy Policy. No electronic storage or transmission method can be guaranteed completely secure.",
+      "dataSharing": "The reviewed source project does not include a Masud Labs server that receives your music library, playlists, or saved lyrics. Optional lyrics requests are sent to LRCLIB and optional album-art searches are sent to Apple's iTunes Search API. Third-party services and network infrastructure may process standard technical information such as IP address and request details.",
+      "dataRetention": "Information stored locally remains on your device until you delete it, clear the app's storage, or uninstall the app, subject to Android backup or restore. Online requests are handled by the relevant third-party service under its own retention practices.",
+      "userRights": [
+        "Manage app permissions through Android settings.",
+        "Delete locally stored app information by clearing app storage or uninstalling the app.",
+        "Review the privacy policies of LRCLIB, Apple, and Google for their handling of information."
+      ],
+      "accountAndDataDeletion": "The reviewed source project does not implement a MMusic Player user account or a Masud Labs server-side user profile. To remove locally stored app data, clear the app's storage or uninstall the app. This may not delete information already handled by third-party services or included in a device backup.",
+      "childrensPrivacy": "MMusic Player is a general-purpose music player and is not intended to collect personal information from children. The reviewed source project does not provide user account or profile registration.",
+      "policyChanges": "This Privacy Policy may be updated when the app's features, data practices, or applicable requirements change."
+    },
+    "termsOfService": {
+      "isDraftNotice": true,
+      "lastUpdated": "December 10, 2026",
+      "acceptanceOfTerms": "By installing or using MMusic Player, you agree to these Terms of Service. If you do not agree, do not use the application.",
+      "permittedUse": "MMusic Player is an Android music player intended to play audio files available on your device and provide supported local playback features and optional online lyrics and album-art lookup.",
+      "userResponsibilities": [
+        "Use only audio files and content that you are authorized to access and play.",
+        "Manage Android permissions and optional online features according to your preferences.",
+        "Understand that online lyrics and artwork lookup depends on third-party services and their availability.",
+        "Keep your device and locally stored data secure."
+      ],
+      "intellectualProperty": "The MMusic Player application, its original source code, interface, branding, and documentation are owned by Masud Labs, except for third-party components and content governed by their own licenses and terms.",
+      "serviceAvailability": "MMusic Player is currently distributed through Google Play Closed Testing to eligible invited testers. Features and availability may change during testing. Public release depends on the applicable platform review and release process.",
+      "thirdPartyServices": "Optional online lyrics lookup uses LRCLIB. Optional album-art search uses Apple's iTunes Search API. Google Play may handle app distribution and any applicable purchase process. These services are subject to their respective terms and privacy policies.",
+      "disclaimer": "MMusic Player is provided on an AS IS and AS AVAILABLE basis without a guarantee of uninterrupted or error-free operation. Audio file availability, device compatibility, and third-party services may affect functionality.",
+      "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs is not liable for indirect or consequential losses arising from use of the application, device issues, unavailable media, or third-party service interruptions.",
+      "changesToTerms": "Masud Labs may update these Terms when the application or applicable requirements change. Revised terms will be published on the Masud Labs website."
+    },
+    "dataDeletion": {
+      "isDraftNotice": false,
+      "accountDeletionInstructions": [
+        "MMusic Player does not provide a separate Masud Labs user account or profile-registration feature in the source project reviewed for this policy.",
+        "There is no MMusic Player account stored on a Masud Labs server to delete in the reviewed source project."
+      ],
+      "personalDataDeletionInstructions": [
+        "To remove locally stored app data, open Android Settings > Apps > MMusic Player > Storage > Clear storage / Clear data. Wording may vary by device.",
+        "Alternatively, uninstall MMusic Player. This removes app-private locally stored information, subject to any Android backup or restore process.",
+        "If you separately saved or exported files outside the app's private storage, find and delete those files separately if you no longer want to keep them."
+      ],
+      "cloudDataHandling": "The reviewed source project does not implement a Masud Labs cloud account or server-side music library. Optional lyrics and album-art searches are handled by LRCLIB and Apple's iTunes Search API under their respective policies. Clearing app storage does not control records retained by third-party services or Android backup systems.",
+      "localDataHandling": "Playlists, playback preferences, equalizer presets, saved lyrics, and selected artwork may be stored locally. Clearing app storage or uninstalling removes app-private local information, subject to Android backup or restore.",
+      "supportNotes": "For questions about MMusic Player privacy or data deletion, contact masudlabssupport@gmail.com. Do not email private music files or sensitive account credentials."
+    }
   }
 ]
