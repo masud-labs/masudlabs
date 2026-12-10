@@ -1,3 +1,4 @@
+
 name: Build Masud Labs Static Test
 
 on:
@@ -11,15 +12,37 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
       - name: Prepare static website
         run: |
           mkdir -p preview
-          echo "Static test workflow is working." > preview/index.html
 
-      - name: Upload preview
+          rsync -av ./ preview/ \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='src/' \
+            --exclude='public/' \
+            --exclude='node_modules/' \
+            --exclude='package.json' \
+            --exclude='bun.lock' \
+            --exclude='tsconfig.json' \
+            --exclude='vite.config.ts' \
+            --exclude='preview/' \
+            --exclude='*.zip'
+
+          touch preview/.nojekyll
+
+          test -f preview/index.html
+          test -f preview/assets/app.js
+          test -f preview/assets/data.js
+          test -f preview/assets/style.css
+
+      - name: Upload static website
         uses: actions/upload-artifact@v4
         with:
-          name: static-preview
+          name: masud-labs-static-website
           path: preview/
+          if-no-files-found: error
+          retention-days: 7
