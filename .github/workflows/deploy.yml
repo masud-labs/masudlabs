@@ -33,6 +33,7 @@ jobs:
             --exclude='public/' \
             --exclude='node_modules/' \
             --exclude='site/' \
+            --exclude='dist/' \
             --exclude='package.json' \
             --exclude='bun.lock' \
             --exclude='tsconfig.json' \
