@@ -42,6 +42,8 @@ jobs:
             --exclude='Index.html' \
             --exclude='*.zip'
 
+          node scripts/sync-apps.mjs site
+
           touch site/.nojekyll
 
           test -f site/index.html
