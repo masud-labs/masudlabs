@@ -29,4 +29,8 @@
   <url><loc>https://masudlabs.de5.net/apps/mmusic-player/privacy-policy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://masudlabs.de5.net/apps/mmusic-player/terms-of-service/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://masudlabs.de5.net/apps/mmusic-player/data-deletion/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://masudlabs.de5.net/apps/mm-player/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://masudlabs.de5.net/apps/mm-player/privacy-policy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://masudlabs.de5.net/apps/mm-player/terms-of-service/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://masudlabs.de5.net/apps/mm-player/data-deletion/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
