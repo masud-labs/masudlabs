@@ -569,5 +569,171 @@
       "localDataHandling": "Playlists, playback preferences, equalizer presets, saved lyrics, and selected artwork may be stored locally. Clearing app storage or uninstalling removes app-private local information, subject to Android backup or restore.",
       "supportNotes": "For questions about MMusic Player privacy or data deletion, contact masudlabssupport@gmail.com. Do not email private music files or sensitive account credentials."
     }
+  },
+  {
+    "id": "mm-player",
+    "slug": "mm-player",
+    "name": "MM Player",
+    "shortDescription": "An Android video and media player with local media browsing, playlists, subtitles, picture-in-picture, network streams, and a PIN-protected private folder.",
+    "longDescription": "MM Player is an Android video and media player developed by Masud Labs. It helps you browse and play video and audio files available on your device, organize media into playlists, select available subtitle and audio tracks, and use playback features such as picture-in-picture. It also supports network playback from URLs that you explicitly provide and includes a Private Folder for protected items stored inside the app's private storage.",
+    "category": "Video & Media",
+    "platform": "Android",
+    "status": "In Development",
+    "version": "1.0",
+    "minimumAndroidVersion": 24,
+    "iconKey": "video",
+    "accent": "violet",
+    "featured": false,
+    "packageName": "com.masud.mmplayer",
+    "screenshots": [],
+    "features": [
+      {
+        "title": "Local Video and Audio Playback",
+        "description": "Browse and play supported video and audio files made available to the app on your Android device.",
+        "state": "implemented"
+      },
+      {
+        "title": "Media Library and Folder Browsing",
+        "description": "Find accessible media using Android's scoped MediaStore, Photo Picker, and Storage Access Framework.",
+        "state": "implemented"
+      },
+      {
+        "title": "Playlists and Playback Controls",
+        "description": "Organize media into playlists and use playback controls, seeking, and supported playback options.",
+        "state": "implemented"
+      },
+      {
+        "title": "Subtitle and Audio Track Selection",
+        "description": "Select available subtitle and audio tracks during supported media playback.",
+        "state": "implemented"
+      },
+      {
+        "title": "Picture-in-Picture",
+        "description": "Continue supported video playback in Android's picture-in-picture window.",
+        "state": "implemented"
+      },
+      {
+        "title": "Network Stream Playback",
+        "description": "Play network media from URLs that you explicitly provide. The remote media host handles the stream request.",
+        "state": "implemented"
+      },
+      {
+        "title": "Private Folder",
+        "description": "Keep selected items inside app-private storage, protected by a SHA-256 hashed PIN and optional system biometric authentication.",
+        "state": "implemented"
+      },
+      {
+        "title": "Playback in the Background",
+        "description": "Use Android's media playback service and notifications for supported background playback.",
+        "state": "implemented"
+      }
+    ],
+    "privacyPolicy": {
+      "isDraftNotice": false,
+      "lastUpdated": "December 11, 2026",
+      "introduction": "MM Player is an Android video and media player developed by Masud Labs. It plays media available on your device and supports network playback from URLs you explicitly provide. It also includes a Private Folder for protected items. This Privacy Policy explains how the reviewed MM Player APK handles media access, locally stored app information, and network requests.",
+      "informationCollected": [
+        "Media files and media metadata, such as file names, locations, duration, and available track information, that you make accessible to MM Player through Android media access tools.",
+        "App data stored locally may include media-library and scan information, playlists, playback state, and application preferences.",
+        "Items that you choose to place in Private Folder are stored in the app's private storage. The folder uses a PIN verifier based on SHA-256 hashing and can optionally use system biometric authentication.",
+        "When you use network playback, the media URL you provide and the resulting connection request are processed to retrieve the selected stream."
+      ],
+      "informationProcessed": [
+        "Local media is browsed and played on your device. The APK uses Android's scoped MediaStore, Photo Picker, and Storage Access Framework for media access.",
+        "Network playback connects to URLs that you explicitly provide. The server hosting that media may receive your device's IP address and standard connection/request information.",
+        "Private Folder items are kept inside app-private sandbox storage and are protected by the app's PIN check and optional system biometric authentication.",
+        "The reviewed APK does not show a Masud Labs account system or a Masud Labs server that receives your media library or playlists."
+      ],
+      "devicePermissions": [
+        {
+          "permission": "Video and Audio Media Access",
+          "purpose": "READ_MEDIA_VIDEO, READ_MEDIA_AUDIO, and READ_MEDIA_VISUAL_USER_SELECTED allow the app to access media you make available through Android's media permissions and selected-media access."
+        },
+        {
+          "permission": "Legacy External Storage Access (Android 12L and earlier)",
+          "purpose": "READ_EXTERNAL_STORAGE is declared for Android versions up to API 32 to support media access on older Android versions."
+        },
+        {
+          "permission": "Manage Media",
+          "purpose": "The app declares MANAGE_MEDIA for supported media-management actions. Android may require a separate user-granted special access for applicable operations."
+        },
+        {
+          "permission": "Internet and Network State",
+          "purpose": "Internet access is used for network media playback from URLs you provide. Network state access helps the app detect connectivity."
+        },
+        {
+          "permission": "Foreground Media Playback and Notifications",
+          "purpose": "The media playback foreground service and notification permission support playback controls and playback that continues when the app is not in the foreground."
+        },
+        {
+          "permission": "Wake Lock",
+          "purpose": "Allows supported playback to keep the device awake as needed while media is playing."
+        },
+        {
+          "permission": "Biometric Authentication",
+          "purpose": "USE_BIOMETRIC and USE_FINGERPRINT support optional system biometric authentication for the Private Folder."
+        },
+        {
+          "permission": "Boot Completed",
+          "purpose": "The app declares RECEIVE_BOOT_COMPLETED for supported background media or scheduled app operations."
+        }
+      ],
+      "googleSignIn": {
+        "applicable": false,
+        "details": "The reviewed MM Player APK does not show Google Sign-In or a Masud Labs hosted user-account feature."
+      },
+      "googleDriveApi": {
+        "applicable": false,
+        "details": "The reviewed MM Player APK does not show Google Drive backup or Google Drive appDataFolder integration."
+      },
+      "dataStorageAndSecurity": "MM Player stores app-specific library information, playlists, playback state, and preferences locally on the Android device. Private Folder items are stored in app-private sandbox storage and protected by a SHA-256 hashed PIN, with optional Android system biometric authentication. The reviewed APK does not show a Masud Labs cloud storage service for these records. Network streams are requested from the URL you provide. No electronic storage or transmission method can be guaranteed completely secure.",
+      "dataSharing": "The reviewed APK does not show a Masud Labs account backend or a service that uploads your local media library or playlists. If you use network playback, the URL's host receives the connection required to deliver the media and may process standard technical information such as your IP address and request details under its own policies. The reviewed APK did not reveal recognizable AdMob, Firebase Analytics, or Crashlytics SDK integrations; this statement applies only to the APK reviewed and may change if a future version adds services.",
+      "dataRetention": "Locally stored playlists, library information, playback state, preferences, and Private Folder items remain in app storage until you delete them, clear MM Player's app storage, or uninstall the app. Clearing app storage or uninstalling removes app-private data, including Private Folder contents. Original media files that are stored in shared device storage are not automatically deleted when MM Player is cleared or uninstalled. Network media is hosted by the URL provider, not stored as a Masud Labs cloud library.",
+      "userRights": [
+        "Manage MM Player's media and special access permissions through Android settings.",
+        "Manage or remove playlists and other app data using the app's available controls.",
+        "Remove app-private data, including Private Folder contents, by clearing the app's storage or uninstalling the app.",
+        "Contact Masud Labs for privacy questions or assistance."
+      ],
+      "accountAndDataDeletion": "The reviewed MM Player APK does not show a separate Masud Labs user account or server-side user profile. To delete app-private information, including playlists, preferences, library records, and Private Folder contents, open Android Settings > Apps > MM Player > Storage > Clear storage / Clear data, or uninstall MM Player. This does not delete original media files stored in shared device folders, or information handled by a network-stream provider.",
+      "childrensPrivacy": "MM Player is a general-purpose media player and is not designed to collect personal information from children through an account-registration system. The reviewed APK does not show a user account or profile registration feature.",
+      "policyChanges": "Masud Labs may update this Privacy Policy when MM Player's features, data handling practices, or applicable requirements change. Updated versions will be published on this page."
+    },
+    "termsOfService": {
+      "isDraftNotice": false,
+      "lastUpdated": "December 11, 2026",
+      "acceptanceOfTerms": "By installing or using MM Player, you agree to these Terms of Service. If you do not agree, do not use the application.",
+      "permittedUse": "MM Player is an Android video and media player intended to browse and play supported media available on your device, organize playlists, use supported playback features, play network streams from URLs you provide, and optionally protect selected items in its Private Folder.",
+      "userResponsibilities": [
+        "Use only media files and network streams that you own or are legally authorized to access and play.",
+        "Only provide network URLs that you are authorized to access. Network stream availability depends on the remote host and network connection.",
+        "Review Android media and special-access permission prompts and grant only the access you want the app to have.",
+        "Keep your device and Private Folder PIN secure. Biometric authentication depends on the Android device's supported system security features.",
+        "Keep separate copies of important original media files. Clearing app storage or uninstalling removes app-private data and Private Folder contents."
+      ],
+      "intellectualProperty": "The MM Player application, its original source code, interface, branding, and documentation are owned by Masud Labs, except for third-party components governed by their own licenses and terms.",
+      "serviceAvailability": "The reviewed MM Player APK is version 1.0. Application features, compatibility, and distribution status may change during development and testing. Availability through Google Play depends on the applicable platform review and release process.",
+      "thirdPartyServices": "MM Player uses Android media access and playback components. Network playback connects to the media URL explicitly provided by the user; the remote server and network provider are independent third parties and are subject to their own terms and privacy policies.",
+      "disclaimer": "MM Player is a media playback utility. It does not provide media content or grant rights to copyrighted material. The app is provided on an AS IS and AS AVAILABLE basis without a guarantee of uninterrupted or error-free operation. Media format support, device compatibility, and remote server availability may affect playback.",
+      "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs is not liable for indirect, incidental, or consequential losses arising from use of the application, loss of locally stored app data, device issues, unsupported media formats, or interruptions caused by remote media hosts or network providers. Nothing in these terms excludes liability that cannot lawfully be excluded.",
+      "changesToTerms": "Masud Labs may update these Terms when the application or applicable requirements change. Revised terms and their effective date will be published on the Masud Labs website."
+    },
+    "dataDeletion": {
+      "isDraftNotice": false,
+      "lastUpdated": "December 11, 2026",
+      "accountDeletionInstructions": [
+        "The reviewed MM Player APK does not show a separate Masud Labs user account or profile-registration feature.",
+        "There is no MM Player account stored on a Masud Labs server to delete in the reviewed APK."
+      ],
+      "personalDataDeletionInstructions": [
+        "To remove MM Player's app-private data, open Android Settings > Apps > MM Player > Storage > Clear storage / Clear data. The exact wording may vary by Android version and device manufacturer.",
+        "Alternatively, uninstall MM Player. This removes app-private data, including locally stored app information and items held in Private Folder.",
+        "Original videos and audio files stored in shared device folders are not automatically deleted when you clear MM Player's app storage or uninstall the app. Delete those original files separately using your device's file manager if you no longer want to keep them.",
+        "If you used a network stream, clearing MM Player does not delete records that may be held by the remote media host or network provider."
+      ],
+      "cloudDataHandling": "The reviewed MM Player APK does not show a Masud Labs cloud account, cloud media library, or Google Drive backup integration. Network streams are delivered by the remote URL host and are not a Masud Labs-hosted media library.",
+      "localDataHandling": "MM Player stores app-specific information locally. Clearing app storage or uninstalling removes app-private information, including playlists, preferences, library records, and Private Folder contents. Original media files in shared device storage remain unless you delete them separately.",
+      "supportNotes": "For assistance with MM Player privacy or data deletion, contact masudlabssupport@gmail.com. Do not email private media files, PINs, or device credentials."
+    }
   }
 ]
