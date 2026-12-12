@@ -7,7 +7,7 @@
     "longDescription": "TakaLog Money Tracker is an offline-first personal finance application developed by Masud Labs. It helps users record income, expenses, account balances, and lend-and-borrow activities. Financial records are stored locally on the Android device, with optional Google Sign-In and encrypted Google Drive app-private backup and restore. The app also supports manual backup and restore. It does not provide hosted cloud synchronization of financial records.",
     "category": "Finance",
     "platform": "Android",
-    "status": "Ready for Release",
+    "status": "In Review",
     "iconKey": "takalog",
     "accent": "violet",
     "featured": true,
