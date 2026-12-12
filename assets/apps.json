@@ -735,5 +735,150 @@
       "localDataHandling": "MM Player stores app-specific information locally. Clearing app storage or uninstalling removes app-private information, including playlists, preferences, library records, and Private Folder contents. Original media files in shared device storage remain unless you delete them separately.",
       "supportNotes": "For assistance with MM Player privacy or data deletion, contact masudlabssupport@gmail.com. Do not email private media files, PINs, or device credentials."
     }
+  },
+  {
+    "id": "kolom-keyboard",
+    "slug": "kolom-keyboard",
+    "name": "Kolom Keyboard",
+    "shortDescription": "A multilingual Android keyboard with Bengali layouts, voice typing, clipboard tools, offline OCR, emoji, stickers, and customizable themes.",
+    "longDescription": "Kolom Keyboard is an Android keyboard by Masud Labs. It supports Bengali typing with Phonetic (Banglish), Probhat, Jatiyo, Alphabetical, and other Bengali layouts, alongside English, Hindi, Arabic, Urdu, Spanish, French, Portuguese, Indonesian, and Turkish. The reviewed APK also includes voice typing, a clipboard manager, saved text, customizable keyboard themes, emoji and symbol packs, stickers, and offline OCR. Kolom Pro offers an ad-free option. Keyboard input is processed as part of normal keyboard operation; the app's privacy and network-service details should be reviewed in its published policy.",
+    "category": "Productivity",
+    "platform": "Android",
+    "status": "In Development",
+    "version": "1.0",
+    "iconKey": "keyboard",
+    "accent": "cyan",
+    "featured": false,
+    "packageName": "com.masud.kolom",
+    "screenshots": [],
+    "features": [
+      {
+        "title": "Bengali Keyboard Layouts",
+        "description": "Type Bengali using Phonetic (Banglish), Probhat, Jatiyo, Alphabetical, and other available Bengali layouts.",
+        "state": "implemented"
+      },
+      {
+        "title": "Multilingual Typing",
+        "description": "Keyboard layouts are available for Bengali, English, Hindi, Arabic, Urdu, Spanish, French, Portuguese, Indonesian, and Turkish.",
+        "state": "implemented"
+      },
+      {
+        "title": "Voice Typing",
+        "description": "Convert speech to text using the voice-typing feature when supported voice recognition services are available.",
+        "state": "implemented"
+      },
+      {
+        "title": "Clipboard Manager and Saved Text",
+        "description": "Keep reusable text snippets and manage copied text from the keyboard tools.",
+        "state": "implemented"
+      },
+      {
+        "title": "Themes and Keyboard Customization",
+        "description": "Personalize the keyboard appearance with the customizable theme store and keyboard studio.",
+        "state": "implemented"
+      },
+      {
+        "title": "Emoji, Symbols and Stickers",
+        "description": "Use emoji, symbol, kaomoji, and sticker packs available inside the app.",
+        "state": "implemented"
+      },
+      {
+        "title": "Offline OCR",
+        "description": "Use the app's offline OCR feature to extract text without relying on an online OCR service.",
+        "state": "implemented"
+      },
+      {
+        "title": "Kolom Pro",
+        "description": "An optional Pro upgrade removes banner, native, and interstitial advertisements.",
+        "state": "implemented"
+      }
+    ],
+    "privacyPolicy": {
+      "isDraftNotice": true,
+      "introduction": "This draft Privacy Policy describes the Kolom Keyboard APK reviewed by Masud Labs. A keyboard must process text input to provide typing functionality. The reviewed APK includes Bengali and multilingual layouts, voice typing, clipboard tools, saved text, offline OCR, emoji and sticker packs, advertisements, Google User Messaging Platform consent, Firebase components, and Google Play Billing. This policy must be verified against the production configuration and backend data practices before publication.",
+      "informationCollected": [
+        "Text that you type is processed by the keyboard to provide text input. The reviewed APK contains an in-app statement that it does not log, store in the cloud, or sell typed keystrokes; this claim should be revalidated against the production build and all enabled services.",
+        "Clipboard content may be accessed when you use the clipboard manager or related keyboard features.",
+        "Voice input is processed when you actively use voice typing; speech recognition availability and processing may depend on the Android voice-recognition service configured on your device.",
+        "The APK includes Firebase components, Google User Messaging Platform consent, advertisements, and Google Play Billing. The exact diagnostic, advertising, consent, and purchase-related data handled by the configured services must be confirmed before this policy is finalized."
+      ],
+      "informationProcessed": [
+        "Keyboard input is processed on the device to provide Bengali transliteration and the supported keyboard layouts.",
+        "The APK describes OCR as offline and includes local keyboard customization, saved text, clipboard, emoji, and sticker features.",
+        "Advertising consent is handled through Google User Messaging Platform before advertisements are loaded, according to the APK's in-app description.",
+        "Google Play Billing components are included for the Kolom Pro upgrade. Purchase verification and entitlement handling may involve Google Play and the app's configured backend."
+      ],
+      "devicePermissions": [
+        {
+          "permission": "Keyboard / Input Method",
+          "purpose": "Required for Kolom Keyboard to appear as an Android input method and enter text in apps where you choose to use it."
+        },
+        {
+          "permission": "Microphone (when requested for voice typing)",
+          "purpose": "Used when you choose the voice-typing feature. Voice recognition may be provided by the configured Android speech-recognition service."
+        },
+        {
+          "permission": "Network Access",
+          "purpose": "Required for applicable online services, advertising, consent, Firebase-connected functionality, and purchase-related operations present in the reviewed APK."
+        }
+      ],
+      "googleSignIn": {
+        "applicable": false,
+        "details": "The reviewed APK strings do not establish a general Google Sign-In account feature. This should be rechecked against the production source and backend configuration."
+      },
+      "firebaseServices": {
+        "applicable": true,
+        "details": "Firebase components and a Kolom Keyboard Cloud Functions endpoint are present in the reviewed APK. The exact Firebase products, information transmitted, retention periods, and server-side processing must be confirmed before this draft is published as a final policy."
+      },
+      "googleDriveApi": {
+        "applicable": false,
+        "details": "The reviewed APK does not establish Google Drive backup or appDataFolder integration."
+      },
+      "dataStorageAndSecurity": "The reviewed APK describes keyboard input, Bengali transliteration, clipboard history, and OCR as on-device/offline features and states that typed keystrokes are not logged, stored in the cloud, or sold. These statements require verification against the production source, enabled Firebase services, and backend configuration. Users should protect their devices and review Android keyboard permissions before enabling the keyboard.",
+      "dataSharing": "The APK includes advertising and Google User Messaging Platform consent, Firebase components, Google Play Billing, and a Cloud Functions endpoint. Data sharing with Google or other service providers may occur when those features are used. The precise data categories and recipients must be verified from the production configuration and applicable provider disclosures before this policy is finalized.",
+      "dataRetention": "The reviewed APK alone does not establish complete retention periods for clipboard history, saved text, Firebase-connected data, advertising data, voice recognition requests, or purchase records. This section must be completed after checking the production source and backend configuration.",
+      "userRights": [
+        "Disable Kolom Keyboard or select another input method through Android settings.",
+        "Manage clipboard items and saved text using the controls provided in the app.",
+        "Manage microphone and other app permissions through Android settings.",
+        "Manage advertising consent where the app presents the consent controls.",
+        "Contact Masud Labs for privacy questions or assistance."
+      ],
+      "accountAndDataDeletion": "The reviewed APK does not establish a complete account-deletion workflow. Local app data can generally be removed through Android Settings > Apps > Kolom Keyboard > Storage > Clear storage / Clear data, or by uninstalling the app. This does not necessarily delete information processed by Google Play, advertising providers, Firebase services, or other connected services. Backend deletion instructions must be added after the production data flows are verified.",
+      "childrensPrivacy": "The reviewed APK does not establish a dedicated child account system. The applicable age suitability and child-directed advertising treatment must be confirmed before publication.",
+      "policyChanges": "Masud Labs may update this Privacy Policy when Kolom Keyboard features, connected services, data handling practices, or applicable requirements change. This draft must be reviewed and completed before public release."
+    },
+    "termsOfService": {
+      "isDraftNotice": true,
+      "acceptanceOfTerms": "By installing or using Kolom Keyboard, you agree to these Terms of Service. If you do not agree, do not enable or use the keyboard.",
+      "permittedUse": "Kolom Keyboard is an Android input method designed for Bengali and multilingual typing, voice typing, clipboard tools, saved text, offline OCR, keyboard themes, emoji, symbols, and stickers.",
+      "userResponsibilities": [
+        "Review Android's system warning and permissions before enabling a third-party keyboard.",
+        "Use the keyboard only for lawful purposes and enter only information you are authorized to provide.",
+        "Protect sensitive information on your device and review clipboard contents before sharing or pasting them.",
+        "Understand that voice recognition, advertising, Firebase-connected features, and Google Play Billing may depend on third-party services."
+      ],
+      "intellectualProperty": "The Kolom Keyboard application, its original source code, interface, branding, and documentation are owned by Masud Labs, except for third-party components governed by their own licenses and terms.",
+      "serviceAvailability": "The reviewed APK identifies Kolom Keyboard version 1.0. Features and availability may change during development and testing. Public availability depends on the applicable platform review and release process.",
+      "thirdPartyServices": "The reviewed APK includes Google User Messaging Platform, advertising components, Firebase components, Google Play Billing, and voice-recognition integration. These services are subject to their respective terms and privacy policies.",
+      "disclaimer": "Kolom Keyboard is provided on an AS IS and AS AVAILABLE basis without a guarantee of uninterrupted or error-free operation. Keyboard compatibility, Android version, voice-recognition availability, and third-party services may affect functionality.",
+      "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs is not liable for indirect or consequential losses arising from use of the keyboard, device issues, unavailable third-party services, or user-managed clipboard and text content. Nothing in these terms excludes liability that cannot lawfully be excluded.",
+      "changesToTerms": "Masud Labs may update these Terms when the application, its services, or applicable requirements change. Revised terms will be published on the Masud Labs website."
+    },
+    "dataDeletion": {
+      "isDraftNotice": true,
+      "accountDeletionInstructions": [
+        "The reviewed APK does not establish a complete Kolom Keyboard account-deletion workflow or whether all Firebase-connected features use user accounts.",
+        "If an account feature is enabled in the production version, account deletion instructions and backend deletion timelines must be added here."
+      ],
+      "personalDataDeletionInstructions": [
+        "To remove locally stored Kolom Keyboard data, open Android Settings > Apps > Kolom Keyboard > Storage > Clear storage / Clear data. Wording may vary by device.",
+        "Alternatively, uninstall Kolom Keyboard. Review any exported or separately saved files and delete them separately if you no longer want to keep them.",
+        "Disabling the keyboard in Android settings stops it from being selected as the active input method but does not necessarily erase its stored app data."
+      ],
+      "cloudDataHandling": "The reviewed APK contains Firebase components and a Cloud Functions endpoint, but the complete server-side data model and deletion behavior have not been established from the APK alone. Backend deletion and retention instructions must be verified before this page is treated as final.",
+      "localDataHandling": "Clipboard history, saved text, preferences, and other app-specific information may be stored locally. Clearing app storage or uninstalling removes app-private local data, subject to Android backup or restore behavior. This does not delete data retained by third-party providers.",
+      "supportNotes": "For privacy or data-deletion assistance, contact masudlabssupport@gmail.com. Do not email passwords, private typed content, authentication tokens, or sensitive clipboard data."
+    }
   }
 ]
