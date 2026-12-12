@@ -17,7 +17,7 @@ for (const app of apps) {
 }
 
 const json = JSON.stringify(apps);
-fs.writeFileSync(path.join(root, "assets", "data.js"), `window.APPS_DATA = ${json};\\n`);
+fs.writeFileSync(path.join(root, "assets", "data.js"), `window.APPS_DATA = ${json};\n`);
 
 const baseUrls = [
   ["/", "1.0"], ["/apps/", "0.9"], ["/about/", "0.7"], ["/contact/", "0.7"],
@@ -67,6 +67,6 @@ for (const app of apps) {
     urls.push([canonical, "0.7"]);
   }
 }
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\\n${urls.map(([url, priority]) => `  <url><loc>https://masudlabs.de5.net${url}</loc><changefreq>weekly</changefreq><priority>${priority}</priority></url>`).join("\\n")}\\n</urlset>\\n`;
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([url, priority]) => `  <url><loc>https://masudlabs.de5.net${url}</loc><changefreq>weekly</changefreq><priority>${priority}</priority></url>`).join("\n")}\n</urlset>\n`;
 fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap);
 console.log(`Generated app data, ${apps.length * 4} app pages, and sitemap from assets/apps.json.`);
