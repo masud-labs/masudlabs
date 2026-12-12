@@ -141,7 +141,8 @@
       "cloudDataHandling": "Optional cloud backups are encrypted .tkb archives stored in the connected Google Account’s private Google Drive appDataFolder. The inspected backup serializer includes app settings, categories, financial transactions, lend-and-borrow people, and lend-and-borrow entries in the archive. The source implements in-app listing and deletion of individual remote backup files. Before deleting them, open Backup & Restore while the Google Account is still connected, turn off Auto Background Backup, then use the delete control beside each listed Google Drive backup and repeat until the list is empty. Verify the list is empty before disconnecting the account. Disconnecting Google Drive, signing out, clearing app storage, or uninstalling TakaLog does not itself delete already uploaded Drive backup files. The inspected source does not use Firebase or a separate cloud database for financial-record synchronization.",
       "localDataHandling": "The app stores financial records in a local Room / SQLite database and app preferences in Android DataStore. Clearing app storage or uninstalling removes this app-private local data. This is permanent unless you have a usable backup. Exported .tkb files saved through the Android file picker are stored wherever you chose and must be deleted separately. Do not clear storage or uninstall until you have exported anything you want to keep.",
       "supportNotes": "For assistance understanding local-data removal, Google account disconnection, or the in-app Drive backup deletion steps, contact masudlabssupport@gmail.com. Please do not email financial records, backup files, Google passwords, access tokens, or recovery passphrases."
-    }
+    },
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.takalog.masud"
   },
   {
     "id": "activity-calendar",
