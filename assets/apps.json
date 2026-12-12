@@ -880,5 +880,149 @@
       "localDataHandling": "Clipboard history, saved text, preferences, and other app-specific information may be stored locally. Clearing app storage or uninstalling removes app-private local data, subject to Android backup or restore behavior. This does not delete data retained by third-party providers.",
       "supportNotes": "For privacy or data-deletion assistance, contact masudlabssupport@gmail.com. Do not email passwords, private typed content, authentication tokens, or sensitive clipboard data."
     }
+  },
+  {
+    "id": "mmfile-file-manager",
+    "slug": "mmfile-file-manager",
+    "name": "MMFile – File Manager",
+    "shortDescription": "A smart Android file manager with storage analysis, duplicate and large-file scanning, Recycle Bin, encrypted Vault, archives, and Google Drive integration.",
+    "longDescription": "MMFile is an Android file manager developed by Masud Labs. It provides local file browsing and management, storage analysis, large-file discovery, SHA-256 duplicate scanning, a Recycle Bin, archive compression and extraction, file splitting, and an AES-256 encrypted Vault. Optional Google Drive integration lets you connect your account and manage supported cloud files. The reviewed APK describes local browsing, storage analysis, duplicate scanning, and Vault encryption as on-device processing; Google Drive features operate only when you explicitly connect your account using OAuth 2.0.",
+    "category": "Tools & Utilities",
+    "platform": "Android",
+    "status": "In Development",
+    "version": "1.0",
+    "iconKey": "filemanager",
+    "accent": "violet",
+    "featured": false,
+    "packageName": "com.masud.mmfile",
+    "screenshots": [],
+    "features": [
+      {
+        "title": "Smart File Management",
+        "description": "Browse and manage files and folders in the Android device's accessible storage.",
+        "state": "implemented"
+      },
+      {
+        "title": "Storage Analyzer",
+        "description": "Analyze device storage and inspect large files and folder usage.",
+        "state": "implemented"
+      },
+      {
+        "title": "Duplicate File Scanner",
+        "description": "Find duplicate files using SHA-256 comparison.",
+        "state": "implemented"
+      },
+      {
+        "title": "Large File Finder",
+        "description": "Locate large files, including files larger than 25 MB.",
+        "state": "implemented"
+      },
+      {
+        "title": "Recycle Bin",
+        "description": "Move supported files to the in-app Recycle Bin and restore them or remove them permanently. Folders require permanent deletion.",
+        "state": "implemented"
+      },
+      {
+        "title": "Encrypted Vault",
+        "description": "Protect selected files using AES-256 encryption with Android Keystore-backed security.",
+        "state": "implemented"
+      },
+      {
+        "title": "Archive Tools",
+        "description": "Compress and extract supported ZIP, 7Z, and TAR archives.",
+        "state": "implemented"
+      },
+      {
+        "title": "File Splitter",
+        "description": "Split large files into sequential .part001 chunks saved inside Workspace/Split.",
+        "state": "implemented"
+      },
+      {
+        "title": "Google Drive Integration",
+        "description": "Connect Google Drive explicitly through OAuth 2.0 to use supported cloud file features.",
+        "state": "implemented"
+      }
+    ],
+    "privacyPolicy": {
+      "isDraftNotice": true,
+      "introduction": "This draft Privacy Policy is based on the MMFile – File Manager version 1.0 APK reviewed by Masud Labs. The APK describes local file browsing, storage analysis, SHA-256 duplicate scanning, and AES-256 Vault encryption as on-device processing. Optional Google Drive features operate only after the user explicitly connects a Google account through OAuth 2.0. The complete Google Drive data flow, OAuth scopes, and retention behavior should be verified before this draft is published as final.",
+      "informationCollected": [
+        "Files and folders that you choose to browse, open, copy, move, scan, archive, or protect using MMFile, together with relevant file names, paths, sizes, and metadata.",
+        "Information needed for storage analysis, large-file discovery, and SHA-256 duplicate-file comparison.",
+        "Files and related information that you explicitly place in the app's encrypted Vault.",
+        "If you connect Google Drive, account authorization information and the cloud file metadata and content required for the Google Drive features you use."
+      ],
+      "informationProcessed": [
+        "Local file browsing, storage analysis, large-file discovery, and SHA-256 duplicate scanning are performed on the device according to the APK's in-app privacy statement.",
+        "Vault items are encrypted locally using AES-256 with Android Keystore-backed security.",
+        "Google Drive integration is optional and starts only when you explicitly connect your account using OAuth 2.0.",
+        "Archive compression/extraction, file splitting, and Recycle Bin operations are performed as file-management functions on the device."
+      ],
+      "devicePermissions": [
+        {
+          "permission": "File and Media Access",
+          "purpose": "Allows MMFile to browse and manage files that you make accessible through Android storage permissions and system file-access interfaces."
+        },
+        {
+          "permission": "Network Access",
+          "purpose": "Used for optional Google Drive connection and cloud file operations when you choose to connect your account."
+        }
+      ],
+      "googleSignIn": {
+        "applicable": false,
+        "details": "The reviewed APK identifies Google Drive OAuth 2.0 account connection. It does not establish a separate general-purpose Google Sign-In account system for MMFile."
+      },
+      "googleDriveApi": {
+        "applicable": true,
+        "details": "The APK contains Google Drive integration and references the Drive API, including appData-related backup references. Users explicitly connect their Google account through OAuth 2.0. The exact OAuth scopes and whether all cloud operations use appDataFolder or ordinary Drive file access must be confirmed from the production source and Google Cloud configuration before this policy is finalized."
+      },
+      "dataStorageAndSecurity": "The APK describes local file browsing, storage analysis, SHA-256 duplicate scanning, and AES-256 Vault encryption as on-device processing. Vault encryption uses Android Keystore-backed security. Google Drive features are optional and require an explicit OAuth 2.0 connection. No electronic storage or transmission method can be guaranteed completely secure; protect your device and Google account credentials.",
+      "dataSharing": "The reviewed APK states that local browsing, storage analysis, duplicate scanning, and Vault encryption are processed on the device. When you explicitly use Google Drive integration, information and files required for those operations are transmitted to Google under the permissions you authorize. The exact scopes, diagnostics, analytics, advertising SDKs, and other third-party integrations should be checked against the production build before publication.",
+      "dataRetention": "Local files remain in their original device locations unless you choose to move, delete, or protect them. Recycle Bin items remain until restored, permanently deleted, or automatically purged according to the app's configured behavior. Vault items remain in the app's protected storage until removed. Google Drive files are subject to your Google account and the app's cloud-file management behavior. Exact automatic purge intervals and cloud retention details should be verified before this draft is finalized.",
+      "userRights": [
+        "Choose which device files and folders to make accessible to MMFile.",
+        "Manage, restore, or permanently delete supported items through the file manager and Recycle Bin.",
+        "Manage items stored in the encrypted Vault using the app's available controls.",
+        "Disconnect Google Drive authorization and manage cloud files through the connected Google account.",
+        "Contact Masud Labs with privacy questions or requests for assistance."
+      ],
+      "accountAndDataDeletion": "MMFile does not establish a separate Masud Labs hosted user-account system in the reviewed APK. To remove local app data, open Android Settings > Apps > MMFile – File Manager > Storage > Clear storage / Clear data, or uninstall the app. This removes app-private data and Vault contents, subject to Android backup behavior. Files in shared device storage are not automatically deleted. Google Drive files are separate and must be managed or deleted through the app's supported cloud controls or Google Drive. Disconnecting OAuth access alone does not necessarily delete cloud files already stored in your account.",
+      "childrensPrivacy": "The reviewed APK does not establish a child account or profile-registration system. The app's age suitability and any child-directed treatment should be confirmed before public release.",
+      "policyChanges": "Masud Labs may update this Privacy Policy when MMFile features, Google Drive integration, data handling practices, or applicable requirements change. Updated versions will be published on the Masud Labs website."
+    },
+    "termsOfService": {
+      "isDraftNotice": true,
+      "acceptanceOfTerms": "By installing or using MMFile – File Manager, you agree to these Terms of Service. If you do not agree, do not use the application.",
+      "permittedUse": "MMFile is an Android file-management utility for browsing and managing accessible local files, analyzing storage, finding duplicates and large files, using a Recycle Bin, compressing and extracting archives, splitting files, protecting selected items in an encrypted Vault, and optionally working with Google Drive.",
+      "userResponsibilities": [
+        "Only access, copy, move, share, or delete files that you own or are authorized to manage.",
+        "Review Android storage permissions and grant only the access required for the file operations you choose.",
+        "Keep your device secure and protect any Vault credentials or recovery information provided by the app.",
+        "Check files before permanently deleting them and keep independent copies of important data.",
+        "Connect only a Google account that you are authorized to use and review the requested OAuth permissions."
+      ],
+      "intellectualProperty": "The MMFile application, its original source code, interface, branding, and documentation are owned by Masud Labs, except for third-party components governed by their own licenses and terms.",
+      "serviceAvailability": "The reviewed MMFile APK identifies version 1.0. Features and availability may change during development and testing. Public distribution depends on the applicable platform review and release process. Google Drive features depend on Google's service availability.",
+      "thirdPartyServices": "Optional cloud integration uses Google Drive through OAuth 2.0. Google services are provided by Google and are subject to Google's own terms and privacy policies.",
+      "disclaimer": "MMFile is a file-management utility and does not guarantee recovery of deleted, corrupted, or inaccessible files. The application is provided on an AS IS and AS AVAILABLE basis without a guarantee of uninterrupted or error-free operation.",
+      "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs is not liable for indirect or consequential losses arising from file deletion, storage failure, device damage, lost Vault access, unavailable cloud services, or user actions performed through the application. Nothing in these terms excludes liability that cannot lawfully be excluded.",
+      "changesToTerms": "Masud Labs may update these Terms when the application or applicable requirements change. Revised terms will be published on the Masud Labs website."
+    },
+    "dataDeletion": {
+      "isDraftNotice": true,
+      "accountDeletionInstructions": [
+        "The reviewed APK does not establish a separate Masud Labs hosted user account.",
+        "To disconnect Google Drive, use the app's Google Drive disconnect control and, if desired, revoke MMFile's authorization in your Google Account. Revoking access does not itself delete files already stored in Google Drive."
+      ],
+      "personalDataDeletionInstructions": [
+        "To remove MMFile's app-private data, open Android Settings > Apps > MMFile – File Manager > Storage > Clear storage / Clear data. Wording may vary by device.",
+        "Alternatively, uninstall MMFile. This removes app-private information, including Vault contents, subject to Android backup behavior.",
+        "Files stored in shared device folders are not automatically deleted when you clear app storage or uninstall the app. Manage those files separately using the file manager.",
+        "Review and empty the in-app Recycle Bin if you want to permanently remove items held there."
+      ],
+      "cloudDataHandling": "Google Drive files are stored in your Google account and are separate from local app storage. Use MMFile's supported cloud file controls or Google Drive to delete cloud items. Disconnecting OAuth access, clearing app storage, or uninstalling MMFile does not necessarily delete cloud files. The precise cloud storage locations and deletion behavior must be confirmed against the production configuration.",
+      "localDataHandling": "Local file operations affect files in the locations you select. Vault content and other app-private data are removed when app storage is cleared or the app is uninstalled. Items in shared device storage remain unless you delete them separately. Recycle Bin contents should be restored or permanently deleted using the app's controls.",
+      "supportNotes": "For MMFile privacy or data-deletion assistance, contact masudlabssupport@gmail.com. Do not email private files, Vault contents, passwords, OAuth tokens, or recovery credentials."
+    }
   }
 ]
