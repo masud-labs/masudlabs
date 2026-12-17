@@ -66,62 +66,50 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/activity-calendar</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/activity-calendar/privacy-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/activity-calendar/terms-of-service</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/activity-calendar/data-deletion</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/my-phone-remote-control</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/my-phone-remote-control/privacy-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/my-phone-remote-control/terms-of-service</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/my-phone-remote-control/data-deletion</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/candy-puzzle</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/candy-puzzle/privacy-policy</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/candy-puzzle/terms-of-service</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://masudlabs.de5.net/apps/candy-puzzle/data-deletion</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
