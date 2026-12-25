@@ -51,18 +51,22 @@
     ],
     "privacyPolicy": {
       "isDraftNotice": false,
-      "lastUpdated": "November 24, 2026",
-      "introduction": "TakaLog Money Tracker is an offline-first personal finance application developed by Masud Labs. This Privacy Policy explains how the app handles information when you use its financial tracking, Google Sign-In, and optional Google Drive backup features.",
+      "lastUpdated": "December 25, 2026",
+      "introduction": "TakaLog Money Tracker is an offline-first personal finance application developed by Masud Labs. This policy explains how TakaLog handles information for local money tracking, optional Google Drive backup, Google Sign-In, and Google Play Pro purchase verification.",
       "informationCollected": [
-        "Financial information entered by users, including income, expenses, transaction amounts, dates, categories, descriptions, and optional notes.",
-        "Lend-and-borrow records and related information entered by users, such as names, contact details, amounts, dates, and notes where provided.",
-        "Google account information when users choose Google Sign-In, including account identifier, email address, display name, and profile photo URL when available.",
+        "Financial information entered by users, including income, expenses, transaction amounts, dates, categories, descriptions, and optional notes. These records are stored locally on the device unless the user includes them in a backup.",
+        "Lend-and-borrow records and related information entered by users, such as names, contact details, amounts, dates, and notes where provided. These records are stored locally unless included in a backup.",
+        "Google account information made available when a user chooses Google Sign-In, such as the Google account identifier, email address, display name, and profile photo URL when available.",
+        "Firebase Authentication user identifier (UID) associated with the signed-in Google account. This identity is used to authenticate Pro purchase verification and associate a verified Pro entitlement with the correct user.",
+        "Google Play purchase and subscription information submitted for verification, including product ID, purchase token, package name, order ID when available, purchase time, and subscription state or expiry information returned by Google Play. The backend stores a SHA-256 hash of the purchase token and purchase/entitlement metadata; it does not need to retain the raw purchase token in its Firestore token record.",
         "Application preferences and settings required to operate the app."
       ],
       "informationProcessed": [
         "Financial records are processed locally on the device to calculate balances, summaries, and transaction reports.",
-        "When Google Drive backup is enabled, the app creates encrypted backup archives and uploads them to the connected Google account.",
-        "When a user restores a backup, the selected backup archive is downloaded and processed by the app."
+        "When Google Drive backup is enabled, the app creates encrypted backup archives and uploads them to the connected Google account's private appDataFolder.",
+        "When a user restores a backup, the selected backup archive is downloaded and processed by the app.",
+        "When a user purchases or restores TakaLog Pro, the app sends the Google Play purchase token to the Masud Labs verification endpoint over HTTPS, together with the product and package information. The backend verifies the purchase with the Google Play Developer API before granting or updating Pro access.",
+        "Firebase Authentication verifies the signed-in user. Firestore stores the server-verified Pro entitlement under that user's Firebase UID. The app reads this entitlement; client-side entitlement writes are not allowed."
       ],
       "devicePermissions": [
         {
@@ -80,33 +84,42 @@
         {
           "permission": "Biometric Authentication",
           "purpose": "Used to support biometric authentication features where enabled by the user."
+        },
+        {
+          "permission": "Google Play Billing (com.android.vending.BILLING)",
+          "purpose": "Required to display and complete Google Play in-app purchases and subscriptions for TakaLog Pro."
         }
       ],
       "googleSignIn": {
         "applicable": true,
-        "details": "TakaLog uses Google Sign-In through Android Credential Manager. If you choose to connect a Google account, the app receives account identification information such as your Google account identifier, email address, display name, and profile photo URL when available. This information is used to identify the connected account for optional Google Drive backup. The app does not receive your Google account password."
+        "details": "TakaLog uses Android Credential Manager and Firebase Authentication for Google Sign-In. If you choose to connect a Google account, the app receives account identification information such as your Google account identifier, email address, display name, and profile photo URL when available. The Firebase Authentication UID is also used to authenticate Pro purchase verification and associate the verified entitlement with your account. The app does not receive your Google account password."
       },
       "googleDriveApi": {
         "applicable": true,
         "details": "TakaLog uses the Google Drive API with the https://www.googleapis.com/auth/drive.appdata scope. This permission allows the app to store and manage its own backup files in the private Google Drive appDataFolder. It does not provide access to your ordinary Google Drive files. Backup files use the .tkb format and are encrypted using AES-256-GCM before upload. The app supports uploading, listing, downloading, restoring, and deleting its backup files."
       },
-      "dataStorageAndSecurity": "TakaLog stores financial records locally using a Room/SQLite database on your Android device. Optional Google Drive backup archives are encrypted using AES-256-GCM before being uploaded over HTTPS. No electronic storage or transmission method can be guaranteed completely secure. Users should protect their devices, Google accounts, and backup recovery information.",
-      "dataSharing": "Masud Labs does not sell, rent, or trade users’ personal or financial information. Information is transmitted to Google when users choose Google Sign-In or Google Drive backup. Google processes information under its own privacy policies and terms. The reviewed application source does not include advertising or analytics SDK integrations.",
-      "dataRetention": "Local financial records remain on your device until you delete them, clear the app storage, or uninstall the app. Google Drive backup files remain in the app-private appDataFolder until deleted through the app or managed through your Google Account. Disconnecting Google Drive stops the app’s backup connection but does not automatically delete previously uploaded backup files.",
+      "dataStorageAndSecurity": "TakaLog stores financial records locally using a Room/SQLite database on your Android device. Optional Google Drive backup archives are encrypted using AES-256-GCM before being uploaded over HTTPS. Firebase Authentication is used for the signed-in identity required for billing verification. The trusted backend stores Pro entitlement and purchase-verification metadata in Cloud Firestore; it does not host the user's financial transaction database. Purchase tokens are sent to the verification backend over HTTPS and checked with Google Play. No electronic storage or transmission method can be guaranteed completely secure. Users should protect their devices, Google accounts, and backup recovery information.",
+      "dataSharing": "Masud Labs does not sell, rent, or trade users' personal or financial information. Google receives information when users choose Google Sign-In, Google Drive backup, or Google Play billing. For Pro verification, the purchase token and relevant purchase details are sent to the Masud Labs Firebase Cloud Function, which checks them with the Google Play Developer API. Firebase Authentication and Cloud Firestore process the user identity and verified Pro entitlement. The reviewed application source does not include advertising or analytics SDK integrations. Google and Firebase services are subject to Google's own privacy policies and terms.",
+      "dataRetention": "Local financial records remain on your device until you delete them, clear the app storage, or uninstall the app. Exported backup files remain wherever you saved them until you delete them. Google Drive backup files remain in the app-private appDataFolder until deleted through the app. Disconnecting Google Drive does not automatically delete previously uploaded backup files. Firebase Authentication identity and Firestore Pro entitlement/purchase-verification metadata are retained while needed to provide account-linked Pro verification, prevent purchase-token reuse across accounts, and maintain purchase status. You may request deletion assistance using the Data Deletion page; legally or technically necessary purchase records may be retained where required or permitted.",
       "userRights": [
         "Access and manage financial records stored locally in the app.",
         "Export or restore backup files using the available backup features.",
         "Disconnect Google Drive access through the app or revoke access through Google Account settings.",
-        "Delete available cloud backup files through the app’s backup management interface.",
+        "Delete available cloud backup files through the app's backup management interface.",
+        "Request deletion of the Firebase Authentication identity and associated Pro entitlement/purchase-verification records by contacting Masud Labs, subject to applicable legal and purchase-record retention requirements.",
         "Contact Masud Labs for privacy-related questions or assistance."
       ],
-      "accountAndDataDeletion": "You can remove local app data by clearing the app storage or uninstalling TakaLog. You can delete available Google Drive backup files through the app’s backup management interface. Disconnecting Google Drive alone does not delete existing backup files. For assistance, contact masudlabssupport@gmail.com or follow the instructions on the TakaLog Data Deletion page.",
+      "accountAndDataDeletion": "You can remove local app data by clearing the app storage or uninstalling TakaLog. You must separately delete Google Drive backups and exported .tkb files. TakaLog also uses Firebase Authentication and Cloud Firestore for Pro purchase verification and entitlement records; these server-side records are not removed by uninstalling the app or disconnecting Google Drive. To request deletion assistance for those records, follow the TakaLog Data Deletion instructions. Cancelling a Google Play subscription is a separate action in Google Play and is not performed by deleting app data.",
       "childrensPrivacy": "TakaLog is not specifically designed for children under the age of 13. Masud Labs does not knowingly collect personal information from children through a separate account registration system.",
-      "policyChanges": "Masud Labs may update this Privacy Policy when app functionality, data handling practices, or applicable legal requirements change. Updated versions will be published on this page with a revised effective date."
+      "policyChanges": "Masud Labs may update this Privacy Policy when app functionality, data handling practices, or applicable legal requirements change. Updated versions will be published on this page with a revised effective date.",
+      "firebaseServices": {
+        "applicable": true,
+        "details": "TakaLog uses Firebase Authentication to verify the signed-in Google user when checking a Google Play purchase or restoring a Pro purchase. The Firebase UID is used to associate the verified entitlement with the correct user. A Firebase Cloud Function verifies the purchase with the Google Play Developer API. Cloud Firestore stores Pro entitlement information such as product, active status, subscription status, purchase/expiry timestamps, and a SHA-256 purchase-token hash. Firestore entitlement data is written by the trusted backend; the Android app reads it. Firebase is not used to store or synchronize the user's financial transaction database."
+      }
     },
     "termsOfService": {
-      "isDraftNotice": true,
-      "lastUpdated": "November 24, 2026",
+      "isDraftNotice": false,
+      "lastUpdated": "December 25, 2026",
       "acceptanceOfTerms": "By installing, accessing, or using TakaLog Money Tracker, you agree to these Terms of Service. If you do not agree, do not use the application.",
       "permittedUse": "TakaLog is an offline-first personal finance record-keeping application for recording and reviewing income, expenses, account balances, categories, and personal lend-and-borrow records. It is provided for personal use and is not a bank, payment service, accounting service, or financial advisory service.",
       "userResponsibilities": [
@@ -114,33 +127,36 @@
         "Keep your Android device and any Google Account used with TakaLog secure. Only connect a Google Account that you are authorized to use.",
         "If you use encrypted backup and restore, keep your recovery passphrase safe. A backup may not be recoverable if the required passphrase is lost or forgotten.",
         "Check that backups complete successfully and keep a separate copy of important exported backup files. Disconnecting Google Drive does not delete backup files already stored there.",
-        "Use the application only for lawful personal purposes. Do not attempt unauthorized access to another person’s device, Google Account, or data, or interfere with the application or its services."
+        "Use the application only for lawful personal purposes. Do not attempt unauthorized access to another person’s device, Google Account, or data, or interfere with the application or its services.",
+        "Google Play manages payment, recurring billing, subscription renewal, and cancellation for TakaLog Pro. Manage or cancel a subscription through your Google Play account. Uninstalling TakaLog or deleting local app data does not cancel a Google Play subscription.",
+        "Use the same Google Play account that made the purchase when restoring a purchase. Pro access is granted only after server-side verification with Google Play."
       ],
       "intellectualProperty": "The TakaLog application, its original source code, interface, branding, graphics, and documentation are owned by Masud Labs, except for third-party components governed by their own licenses and terms.",
-      "serviceAvailability": "TakaLog Money Tracker is prepared for release. Public availability and distribution depend on the applicable platform review and release process. Features may change in future versions. The application is provided without a guarantee of uninterrupted, error-free, or permanently available operation. Google Sign-In and Google Drive backup functions also depend on services operated by Google.",
-      "thirdPartyServices": "The inspected TakaLog source uses Android Credential Manager for Google Sign-In and the Google Drive API with the https://www.googleapis.com/auth/drive.appdata scope for optional backup and restore in the private Google Drive appDataFolder. The inspected source does not implement Firebase Authentication, Cloud Firestore, or a Masud Labs hosted account or financial-record synchronization backend. Google services are provided by Google LLC and are subject to Google’s own terms and privacy policies.",
+      "serviceAvailability": "TakaLog Money Tracker is distributed through Google Play where available. Features may change in future versions. The application is provided without a guarantee of uninterrupted, error-free, or permanently available operation. Google Sign-In, Google Drive backup, Firebase Authentication, Firebase services, and Google Play billing depend on services operated by Google.",
+      "thirdPartyServices": "TakaLog uses Android Credential Manager and Firebase Authentication for Google Sign-In and user authentication during Pro purchase verification. The app uses the Google Drive API with the https://www.googleapis.com/auth/drive.appdata scope for optional encrypted backup and restore in the private Google Drive appDataFolder. TakaLog Pro purchases and subscriptions are processed by Google Play. A Masud Labs Firebase Cloud Function verifies purchase tokens with the Google Play Developer API and stores verified Pro entitlement and purchase metadata in Cloud Firestore. Firebase/Firestore are not used to synchronize the user's financial transaction database. Google services are provided by Google LLC and are subject to Google's own terms and privacy policies.",
       "disclaimer": "TakaLog is a personal record-keeping tool. It does not connect to banks or verify transactions with financial institutions, and it does not provide financial, banking, tax, investment, accounting, or legal advice. You should independently verify important records and decisions. To the maximum extent permitted by law, the application is provided on an \"AS IS\" and \"AS AVAILABLE\" basis without warranties of any kind.",
       "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs will not be liable for indirect, incidental, special, consequential, or financial losses arising from use or inability to use TakaLog, inaccurate user-entered records, device loss or failure, forgotten recovery passphrases, failed or unavailable backups, or interruptions or changes to Google services. Nothing in these terms excludes liability that cannot lawfully be excluded.",
       "changesToTerms": "Masud Labs may update these Terms when the application, its services, or applicable requirements change. The revised version and its effective date will be published on this page. Where required by applicable law, users will be notified of material changes."
     },
     "dataDeletion": {
-      "isDraftNotice": true,
-      "lastUpdated": "November 24, 2026",
+      "isDraftNotice": false,
+      "lastUpdated": "December 25, 2026",
       "accountDeletionInstructions": [
-        "TakaLog does not create a separate Masud Labs hosted user account. Google Sign-In is used to identify the Google account connected to the optional Google Drive backup feature; the inspected source stores the connected account details in the app’s local preferences.",
-        "To remove the Google account connection from TakaLog, open the app’s Backup & Restore screen and use Disconnect. This removes the app’s locally stored connected-account state and stops the current connection; it does not delete backup files already stored in Google Drive.",
-        "If you also want to revoke TakaLog’s Google authorization, review the third-party app access section of your Google Account and remove TakaLog’s access there. Revoking access alone should not be treated as confirmation that existing backup files have been deleted.",
-        "For help understanding these steps, contact masudlabssupport@gmail.com. Masud Labs cannot directly browse or delete files in your private Google Drive appDataFolder from a hosted account system because the inspected source contains no such backend."
+        "TakaLog does not provide a separate Masud Labs website account or an in-app self-service account-deletion control. When you sign in, Firebase Authentication creates or uses a Google-linked Firebase user identity. This identity is used for Google Sign-In features and to associate verified TakaLog Pro entitlements with the correct user.",
+        "To request deletion of the Firebase Authentication identity and associated TakaLog Pro entitlement and purchase-verification metadata, email masudlabssupport@gmail.com from the Google account email used in TakaLog. Include the app name and state that you are requesting deletion of your Firebase account/Pro entitlement data. Masud Labs may ask for reasonable information to verify the request. Never send your Google password, Firebase ID token, Google access token, or purchase token.",
+        "Deleting Firebase identity or entitlement records does not cancel a Google Play subscription. To cancel an active subscription, open Google Play > profile > Payments & subscriptions > Subscriptions > TakaLog Money Tracker and cancel it there. Google Play controls billing and any remaining access period.",
+        "Disconnecting Google Drive in TakaLog removes the app's local connected-account state but does not delete backup files already stored in Google Drive. Revoke Google authorization separately at https://myaccount.google.com/connections if desired.",
+        "Masud Labs will review deletion requests and remove eligible Firebase Authentication and Firestore records under its control, subject to applicable legal obligations, purchase-fraud prevention, and records that must be retained. Google independently controls data held by Google Play, Google Drive, and Google services."
       ],
       "personalDataDeletionInstructions": [
         "To erase TakaLog data stored on your Android device, open Android Settings > Apps > TakaLog Money Tracker > Storage > Clear storage / Clear data. The exact wording may vary by Android version and device manufacturer.",
-        "Alternatively, uninstall TakaLog. The inspected Android manifest disables Android app backup (android:allowBackup=\"false\"). Clearing storage or uninstalling removes the app’s local database and preferences, including locally stored transaction, category, lend-and-borrow, app-setting, and connected-account data.",
-        "If you exported a local .tkb backup through Android’s file picker, that file is saved to a location you selected and is outside the app’s private storage. Find and delete that exported file separately if you no longer want to retain it.",
-        "Deleting local app data does not delete Google Drive backups. Follow the cloud-backup deletion steps below as a separate action."
+        "Alternatively, uninstall TakaLog. Clearing storage or uninstalling removes the app's local database and preferences, including locally stored transaction, category, lend-and-borrow, app-setting, and connected-account data. This does not delete Firebase billing records or Google Drive backups.",
+        "If you exported a local .tkb backup through Android's file picker, that file is saved to a location you selected and is outside the app's private storage. Find and delete that exported file separately if you no longer want to retain it.",
+        "Deleting local app data does not delete Google Drive backups or server-side Pro entitlement records. Follow the separate cloud and Firebase deletion steps on this page."
       ],
-      "cloudDataHandling": "Optional cloud backups are encrypted .tkb archives stored in the connected Google Account’s private Google Drive appDataFolder. The inspected backup serializer includes app settings, categories, financial transactions, lend-and-borrow people, and lend-and-borrow entries in the archive. The source implements in-app listing and deletion of individual remote backup files. Before deleting them, open Backup & Restore while the Google Account is still connected, turn off Auto Background Backup, then use the delete control beside each listed Google Drive backup and repeat until the list is empty. Verify the list is empty before disconnecting the account. Disconnecting Google Drive, signing out, clearing app storage, or uninstalling TakaLog does not itself delete already uploaded Drive backup files. The inspected source does not use Firebase or a separate cloud database for financial-record synchronization.",
+      "cloudDataHandling": "Optional cloud backups are encrypted .tkb archives stored in the connected Google Account's private Google Drive appDataFolder. The backup archive may contain app settings, categories, financial transactions, lend-and-borrow people, and lend-and-borrow entries. The app implements in-app listing and deletion of individual remote backup files. Before deleting them, open Backup & Restore while the Google Account is still connected, turn off Auto Background Backup, then use the delete control beside each listed Google Drive backup and repeat until the list is empty. Verify the list is empty before disconnecting the account. Disconnecting Google Drive, signing out, clearing app storage, or uninstalling TakaLog does not itself delete already uploaded Drive backup files.",
       "localDataHandling": "The app stores financial records in a local Room / SQLite database and app preferences in Android DataStore. Clearing app storage or uninstalling removes this app-private local data. This is permanent unless you have a usable backup. Exported .tkb files saved through the Android file picker are stored wherever you chose and must be deleted separately. Do not clear storage or uninstall until you have exported anything you want to keep.",
-      "supportNotes": "For assistance understanding local-data removal, Google account disconnection, or the in-app Drive backup deletion steps, contact masudlabssupport@gmail.com. Please do not email financial records, backup files, Google passwords, access tokens, or recovery passphrases."
+      "supportNotes": "For assistance with local-data removal, Google Drive backup deletion, or deletion of Firebase Authentication and Pro entitlement records, contact masudlabssupport@gmail.com. Requests are reviewed manually; no automated deletion endpoint is currently provided. Do not email financial records, backup files, Google passwords, access tokens, Firebase ID tokens, purchase tokens, or recovery passphrases."
     },
     "playStoreUrl": "https://play.google.com/store/apps/details?id=com.takalog.masud"
   },
