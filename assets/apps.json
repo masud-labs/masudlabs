@@ -752,5 +752,151 @@
       "localDataHandling": "Local file operations affect files in the locations you select. Vault content and other app-private data are removed when app storage is cleared or the app is uninstalled. Items in shared device storage remain unless you delete them separately. Recycle Bin contents should be restored or permanently deleted using the app's controls.",
       "supportNotes": "For MMFile privacy or data-deletion assistance, contact masudlabssupport@gmail.com. Do not email private files, Vault contents, passwords, OAuth tokens, or recovery credentials."
     }
+  },
+  {
+    "id": "mm-timestamp-camera-pro",
+    "slug": "mm-timestamp-camera-pro",
+    "name": "MM Timestamp Camera Pro",
+    "shortDescription": "Capture photos and videos with date, time, location, and weather stamps, plus voice notes and project-based records.",
+    "longDescription": "MM Timestamp Camera Pro is an Android camera and documentation utility by Masud Labs. It is designed to capture photos and videos with configurable date and time stamps, optional GPS location and weather information, and supporting voice notes and project records. Media and app-managed records are handled on the device. Optional network features include time verification through a Google endpoint and weather lookups through Open-Meteo.",
+    "category": "Photography",
+    "platform": "Android",
+    "status": "Release Preparation",
+    "version": "1.0",
+    "iconKey": "camera",
+    "accent": "violet",
+    "featured": false,
+    "screenshots": [],
+    "features": [
+      {
+        "title": "Timestamp Photo Capture",
+        "description": "Capture photos with configurable date and time information displayed as a timestamp.",
+        "state": "implemented"
+      },
+      {
+        "title": "Video Recording",
+        "description": "Record videos with supported timestamp and documentation overlays.",
+        "state": "implemented"
+      },
+      {
+        "title": "GPS Location Stamps",
+        "description": "Optionally use device location to include coordinates and location details in supported stamps.",
+        "state": "implemented"
+      },
+      {
+        "title": "Weather Information",
+        "description": "Optionally retrieve weather details from Open-Meteo using the location coordinates needed for the lookup.",
+        "state": "implemented"
+      },
+      {
+        "title": "Voice Notes",
+        "description": "Create voice recordings as supporting notes for camera records when microphone access is granted.",
+        "state": "implemented"
+      },
+      {
+        "title": "Media Metadata",
+        "description": "Work with photo and video metadata, including relevant capture and location information where available.",
+        "state": "implemented"
+      },
+      {
+        "title": "Local Project Records",
+        "description": "Keep app-managed project information and related records in local app storage.",
+        "state": "implemented"
+      },
+      {
+        "title": "Network Time Verification",
+        "description": "Optionally check network time using a Google endpoint.",
+        "state": "implemented"
+      }
+    ],
+    "privacyPolicy": {
+      "isDraftNotice": true,
+      "lastUpdated": "December 27, 2026",
+      "introduction": "This Privacy Policy describes the data handling identified during a source review of MM Timestamp Camera Pro version 1.0 by Masud Labs. The app uses camera, optional location and microphone features to support timestamped media and voice notes. App-managed records are stored locally. Optional network features include a Google endpoint for network-time verification and Open-Meteo for weather lookups. The policy should be checked against the final release build and actual device behavior before public release.",
+      "informationCollected": [
+        "Photos and videos that you capture or select in the app, including associated media metadata such as capture time and location where available.",
+        "Device location information when you grant location permission and use location-based stamps or weather features.",
+        "Audio captured when you explicitly use supported voice-note or video-audio recording features.",
+        "Project information, app settings, and other records that you create within the app."
+      ],
+      "informationProcessed": [
+        "Camera images and video are captured for the features you choose and saved to the media location used by the app.",
+        "Location is processed to provide coordinates, address details, or location stamps when you enable those features.",
+        "Voice recordings are created only when you initiate a supported audio-recording feature.",
+        "App settings and project records are stored locally on your Android device.",
+        "If you use weather information, the app sends the latitude and longitude required for the weather lookup to Open-Meteo.",
+        "If you request network-time verification, the app contacts a Google endpoint and reads the network response date information."
+      ],
+      "devicePermissions": [
+        {
+          "permission": "Camera",
+          "purpose": "Used to capture photos and record videos when you use the camera features."
+        },
+        {
+          "permission": "Location",
+          "purpose": "Optional; used for GPS coordinates, location stamps, and location-based weather lookup when enabled."
+        },
+        {
+          "permission": "Microphone",
+          "purpose": "Optional; used when you create voice notes or record video with audio."
+        },
+        {
+          "permission": "Photos, Videos and File Access",
+          "purpose": "Used to save, open, or manage media and files selected through Android storage interfaces."
+        },
+        {
+          "permission": "Internet Access",
+          "purpose": "Used for optional network-time verification and weather lookup features."
+        }
+      ],
+      "dataStorageAndSecurity": "App settings, project information, and app-managed records are stored locally on the Android device. Captured photos and videos are saved to the media location used by the app and may remain in shared storage after the app is uninstalled. The reviewed project configuration disables Android automatic app backup. Protect your device with an appropriate screen lock and review media metadata before sharing files. No storage or transmission method can be guaranteed completely secure.",
+      "dataSharing": "Masud Labs does not operate a proprietary media-upload backend for this app, and the reviewed source did not include advertising or analytics SDK integrations. The app does not automatically upload captured photos, videos, or voice notes to Masud Labs. When you use weather lookup, the required location coordinates are sent to Open-Meteo. Network-time verification contacts a Google endpoint. Android system geocoding may use a device/provider service for address lookup. Those providers process requests under their own terms and privacy policies. Sharing or exporting media to another app or service is initiated by you.",
+      "dataRetention": "App-managed settings and project records remain in local app storage until you delete them, clear app storage, or uninstall the app. Photos and videos saved to shared device storage may remain after uninstall and must be deleted separately using your gallery or file manager. Files you export or share remain with the destination you choose.",
+      "userRights": [
+        "Choose whether to grant Camera, Location, and Microphone permissions through Android settings.",
+        "Use optional location, weather, and network-time features only when needed.",
+        "Manage or delete app-managed records using the app's available controls or Android app-storage settings.",
+        "Review and delete captured media or exported files using your device's gallery or file manager.",
+        "Contact Masud Labs with privacy questions or requests for assistance."
+      ],
+      "accountAndDataDeletion": "The reviewed project does not establish a separate Masud Labs hosted user-account system. To remove app-private settings and project records, use Android Settings > Apps > MM Timestamp Camera Pro > Storage > Clear storage / Clear data, or uninstall the app. Wording may vary by device. Photos and videos saved to shared device storage or exported to another location are not necessarily deleted when app storage is cleared or the app is uninstalled; remove those files separately using your gallery or file manager.",
+      "childrensPrivacy": "MM Timestamp Camera Pro is a general-purpose camera and documentation utility. It does not establish a separate child account or profile-registration system. Parents and guardians should supervise children's use of camera, location, and microphone features.",
+      "policyChanges": "Masud Labs may update this Privacy Policy when app features, data handling practices, or applicable requirements change. Updated versions will be published on the Masud Labs website with a revised effective date."
+    },
+    "termsOfService": {
+      "isDraftNotice": true,
+      "lastUpdated": "December 27, 2026",
+      "acceptanceOfTerms": "By installing or using MM Timestamp Camera Pro, you agree to these Terms of Service. If you do not agree, do not use the application.",
+      "permittedUse": "MM Timestamp Camera Pro is an Android camera and documentation utility for capturing photos and videos with timestamp information and optional location or weather details, and for maintaining supporting voice notes and local project records.",
+      "userResponsibilities": [
+        "Grant Camera, Location, and Microphone permissions only when you want to use the related features.",
+        "Ensure you have permission to photograph, record, or collect location information about people and places.",
+        "Review media and embedded metadata before sharing photos or videos with others.",
+        "Keep independent copies of important media and project records.",
+        "Use the application only for lawful purposes and respect the privacy and rights of others."
+      ],
+      "intellectualProperty": "The MM Timestamp Camera Pro application, its original source code, interface, branding, and documentation are owned by Masud Labs, except for third-party components governed by their own licenses and terms.",
+      "serviceAvailability": "The reviewed project is version 1.0 and is in release preparation. Features and availability may change before public distribution. Release readiness depends on final build, device testing, signing, and applicable platform review.",
+      "thirdPartyServices": "Optional weather lookup uses Open-Meteo. Network-time verification contacts a Google endpoint. Android address lookup may rely on a device/provider geocoding service. These services are operated by their respective providers and are subject to their terms and privacy policies.",
+      "disclaimer": "The app is a camera and documentation utility, not a guaranteed timekeeping, surveying, weather-safety, or evidence-verification service. Timestamp, location, address, and weather information may be unavailable or inaccurate. The application is provided on an AS IS and AS AVAILABLE basis without a guarantee of uninterrupted or error-free operation.",
+      "limitationOfLiability": "To the maximum extent permitted by applicable law, Masud Labs is not liable for indirect or consequential losses arising from media loss, inaccurate timestamps or location information, device failure, unavailable third-party services, or user sharing and deletion actions. Nothing in these terms excludes liability that cannot lawfully be excluded.",
+      "changesToTerms": "Masud Labs may update these Terms when the application or applicable requirements change. Revised terms will be published on the Masud Labs website."
+    },
+    "dataDeletion": {
+      "isDraftNotice": true,
+      "accountDeletionInstructions": [
+        "MM Timestamp Camera Pro does not establish a separate Masud Labs hosted user-account system in the reviewed project.",
+        "There is no hosted app account to request deletion from. Contact Masud Labs if you need help understanding the app's local data handling."
+      ],
+      "personalDataDeletionInstructions": [
+        "To remove app-private settings and project records, open Android Settings > Apps > MM Timestamp Camera Pro > Storage > Clear storage / Clear data. The wording may vary by Android version and device manufacturer.",
+        "Alternatively, uninstall MM Timestamp Camera Pro to remove its app-private data.",
+        "Photos and videos saved to shared device storage may remain after clearing app data or uninstalling. Delete those separately using your device's gallery or file manager.",
+        "Delete exported copies or files shared to other apps or cloud services separately from those destinations."
+      ],
+      "cloudDataHandling": "The reviewed project does not implement a Masud Labs hosted media-upload or cloud-synchronization backend. Optional weather requests send the coordinates required for the lookup to Open-Meteo; network-time verification contacts a Google endpoint. Those service providers handle their own request logs under their respective policies.",
+      "localDataHandling": "App-managed settings and project records are stored locally and are removed when app storage is cleared or the app is uninstalled. Media saved in shared storage and files exported to other locations are outside app-private storage and must be removed separately.",
+      "supportNotes": "For MM Timestamp Camera Pro privacy or data-deletion questions, contact masudlabssupport@gmail.com. Do not email private photos, videos, voice recordings, or other sensitive media."
+    }
   }
 ]
